@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 1</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: yellow;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 200px 1fr 200px;
+            gap: 20px;
+            margin: 20px;
+        }
+
+        /* Menu trái */
+        nav {
+            border-right: 1px solid #333;
+            padding-right: 10px;
+        }
+
+        nav h3 {
+            margin-top: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav li {
+            margin-bottom: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: blue;
+        }
+
+        /* Nội dung chính */
+        main article {
+            margin-bottom: 30px;
+        }
+
+        main article p {
+            margin-bottom: 5px;
+        }
+
+        main .date {
+            font-style: italic;
+            color: #555;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+
+        /* Last posts bên phải */
+        aside {
+            height: 150px;
+            border: 1px dashed green;
+            padding: 10px;
+        }
+
+        aside h3 {
+            margin-top: 0;
+        }
+
+        aside ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        aside li {
+            margin-bottom: 8px;
+        }
+
+        aside a {
+            text-decoration: none;
+            color: blue;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>My blog about my life</h1>
+    </header>
+
+    <div class="container">
+        <!-- Menu -->
+        <nav>
+            <h3>Menu</h3>
+            <ul>
+                <li><a href="#">Today</a></li>
+                <li><a href="#">Yesterday</a></li>
+                <li><a href="#">Last week</a></li>
+                <li><a href="#">Archives</a></li>
+            </ul>
+        </nav>
+
+        <!-- Nội dung -->
+        <main>
+            <article>
+                <h2>Meeting with supervisor</h2>
+                <p class="date">14 Dec 2011</p>
+                <p>Today I went to the university by bus.</p>
+                <p>I had a met with my PhD supervisor.</p>
+            </article>
+
+            <article>
+                <h2>New car!!!</h2>
+                <p class="date">12 Dec 2011</p>
+                <p>Today I bought my new car. It's a Honda Accord and it's really nice.</p>
+                <p>I met some friends at a pub</p>
+            </article>
+
+            <article>
+                <h2>Visit my parents</h2>
+                <p class="date">10 Dec 2011</p>
+                <p>Tried to contact my PhD supervisor. He was out of his office.</p>
+                <p>I visited my parents and we had a nice dinner together.</p>
+            </article>
+        </main>
+
+        <!-- Last posts -->
+        <aside>
+            <h3>Last posts</h3>
+            <ul>
+                <li><a href="#">Meeting with supervisor</a></li>
+                <li><a href="#">New car!!!</a></li>
+                <li><a href="#">Visit my parents</a></li>
+            </ul>
+        </aside>
+    </div>
+</body>
+
+</html>
